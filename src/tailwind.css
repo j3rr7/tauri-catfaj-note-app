@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "konsta/vue/theme.css";
+
+@theme {
+    --color-brand-primary: #007aff;
+    --color-brand-red: #ff0000;
+    --color-brand-green: #00ff00;
+    --color-brand-yellow: #ffff00;
+}
